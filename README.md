@@ -1,4 +1,8 @@
-# Pandas EDA Practice
+<p align="center">
+  <img src="https://pandas.pydata.org/static/img/pandas.svg" alt="pandas" width="280">
+</p>
+
+<h1 align="center">Pandas EDA Practice</h1>
 
 <p align="center">
   <b>A structured, hands-on repository to master Pandas for Data Analysis & Exploratory Data Analysis</b>
@@ -132,7 +136,20 @@ A reviewer can clearly observe:
 
 ## Author
 
-**Shivam Kumar**
-AI & Data Science | Cybersecurity
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/318993960?v=4" width="120" height="120" style="border-radius: 50%; border: 3px solid #e1e4e8;" alt="Shivam Kumar"/>
+</p>
 
-[GitHub](https://github.com/shivamkumar98017) · [LinkedIn](https://www.linkedin.com/in/shivam-kumar-b24677431/) · [Instagram](https://www.instagram.com/shivamkumar98017/)
+<p align="center">
+  <b>Shivam Kumar</b><br>
+  AI/ML Engineer • Cybersecurity Enthusiast<br>
+  Motihari, Bihar
+</p>
+
+<p align="center">
+  <a href="https://github.com/shivamkumar98017">GitHub</a> •
+  <a href="https://www.instagram.com/shivamkumar98017/">Instagram</a> •
+  <a href="https://www.linkedin.com/in/shivam-kumar-b24677431/">LinkedIn</a> •
+  <a href="https://x.com/shivamk344007">X</a> •
+  <a href="mailto:shivamk34442@gmail.com">Email</a>
+</p>
