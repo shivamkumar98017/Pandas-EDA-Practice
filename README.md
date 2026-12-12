@@ -153,3 +153,26 @@ A reviewer can clearly observe:
   <a href="https://x.com/shivamk344007">X</a> •
   <a href="mailto:shivamk34442@gmail.com">Email</a>
 </p>
+
+
+## Recommended Analysis Workflow
+
+Use the notebooks as a repeatable data-analysis workflow:
+
+1. **Inspect:** understand dimensions, column names, data types, and sample records.
+2. **Select:** practise label-based and position-based indexing and conditional filtering.
+3. **Clean:** inspect missing values, duplicates, and inconsistent text.
+4. **Transform:** create derived columns and apply string or data-type operations.
+5. **Summarize:** use GroupBy and aggregations to answer questions about the data.
+6. **Communicate:** explain the main findings from the case study in clear language.
+
+### Good Habits
+
+- Keep the original data unchanged when experimenting with transformations.
+- Check missing-value counts before and after cleaning.
+- Validate row counts and data types after important operations.
+- Prefer clear, reproducible notebook cells over unexplained one-line solutions.
+
+### Next Step
+
+After strengthening data cleaning and EDA, continue to [Feature Engineering](https://github.com/shivamkumar98017/Feature-Engineering) to create and evaluate model-ready features.
