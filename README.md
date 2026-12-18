@@ -32,6 +32,8 @@ Follow this exact sequence for the best results:
 
 > This is the final step of the foundation track. After this, you are ready for Machine Learning projects.
 
+> **Note:** Some concepts that are intentionally not covered in this repository are explained in detail in the next repositories of this learning series. Follow the Recommended Learning Path above so you don’t have to re-learn the same topics.
+
 ---
 
 ## Overview
