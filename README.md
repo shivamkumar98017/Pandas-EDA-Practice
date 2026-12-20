@@ -151,11 +151,11 @@ flowchart TD
 
 ## What I Practised & Learned
 
-I practised using Pandas to explore and prepare tabular data through student, expense, product, sales, and employee examples. One recurring task was creating useful columns from existing information—for instance, calculating total marks and percentages, or deriving revenue, profit, and inventory value. I also filtered records to answer questions about particular students, products, or employees.
+I used student, expense, product, sales, and employee datasets to practise moving from raw tables to more useful analysis. The notebooks include selecting and filtering records, creating calculated columns, checking missing values, cleaning text, converting dates, finding duplicates, sorting and ranking records, and applying grouped summaries. In the case-study work, I also examined duplicate order IDs and compared ways to identify and remove repeated records.
 
-A problem that helped connect several concepts was working with incomplete and untidy data. I practised checking missing values and their percentages, standardising text, converting date strings with `to_datetime()`, and identifying duplicate records. I learned that cleaning is not a single command: first inspect the data, then decide what needs fixing, and finally verify the result.
+**What I understood:** Data cleaning decisions depend on what a row represents. A repeated order ID may indicate a duplicate record, but it is important to inspect the rows before deleting anything. Similarly, missing values should be counted and understood before choosing how to handle them. I learned to inspect a DataFrame with methods such as `info()` and `isna().sum()`, make a targeted change, and then inspect the result again.
 
-Sorting, ranking, top/bottom selection, and GroupBy practice helped me move from simply viewing a DataFrame to asking more focused questions about it.
+**What challenged me:** Avoiding the temptation to clean data blindly. Removing duplicates using the wrong subset can discard valid records, and converting dates or text without checking the original format can introduce errors. The practice helped me see EDA as an iterative process: inspect, ask a question, transform carefully, and verify whether the result still makes sense.
 
 ## Author
 
