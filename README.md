@@ -136,6 +136,25 @@ A reviewer can clearly observe:
 
 ---
 
+## What I Practised & Learned
+
+The practice notebooks apply Pandas to student, expense, product, sales, and employee datasets. They demonstrate practice with:
+
+- Selecting Series and multiple DataFrame columns, and filtering rows using one or several conditions.
+- Using `isin()`, `loc`, and `iloc` for conditional, label-based, and position-based selection.
+- Inspecting data with `head()`, `tail()`, `info()`, `shape`, `columns`, and `dtypes`.
+- Creating calculated columns such as total marks, percentages, revenue, profit, and inventory value.
+- Applying row-wise and column-wise calculations, averages, clipping, and NumPy conditional labels.
+- Detecting missing values with `isna()`, counting nulls, and calculating missing-value percentages.
+- Converting text dates with `to_datetime()` and extracting date components.
+- Sorting by one or multiple columns, controlling sort order and NaN placement, and sorting indexes.
+- Retrieving top/bottom records with `nlargest()` and `nsmallest()`, and creating ranks with `rank()`.
+- Detecting duplicates, counting duplicate records, and removing duplicates by selected columns.
+- Cleaning text with `strip()`, whitespace normalization, `replace()`, and case standardisation.
+- Applying GroupBy and aggregation concepts to practical analytical questions in the later notebooks.
+
+The practice examples connect individual Pandas operations to data-cleaning and exploratory-analysis tasks.
+
 ## Author
 
 <p align="center">
