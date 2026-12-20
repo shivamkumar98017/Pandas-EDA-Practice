@@ -136,6 +136,19 @@ A reviewer can clearly observe:
 
 ---
 
+## Learning Map
+
+```mermaid
+flowchart TD
+ A["Series & DataFrames"] --> B["Load & Inspect Data"]
+ B --> C["Selection & Filtering"]
+ C --> D["Missing Values"]
+ D --> E["Cleaning & Transformation"]
+ E --> F["Sorting, Ranking & Duplicates"]
+ F --> G["GroupBy & Aggregation"]
+ G --> H["EDA Case Study"]
+```
+
 ## What I Practised & Learned
 
 The practice notebooks apply Pandas to student, expense, product, sales, and employee datasets. They demonstrate practice with:
