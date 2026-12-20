@@ -151,22 +151,11 @@ flowchart TD
 
 ## What I Practised & Learned
 
-The practice notebooks apply Pandas to student, expense, product, sales, and employee datasets. They demonstrate practice with:
+I practised using Pandas to explore and prepare tabular data through student, expense, product, sales, and employee examples. One recurring task was creating useful columns from existing information—for instance, calculating total marks and percentages, or deriving revenue, profit, and inventory value. I also filtered records to answer questions about particular students, products, or employees.
 
-- Selecting Series and multiple DataFrame columns, and filtering rows using one or several conditions.
-- Using `isin()`, `loc`, and `iloc` for conditional, label-based, and position-based selection.
-- Inspecting data with `head()`, `tail()`, `info()`, `shape`, `columns`, and `dtypes`.
-- Creating calculated columns such as total marks, percentages, revenue, profit, and inventory value.
-- Applying row-wise and column-wise calculations, averages, clipping, and NumPy conditional labels.
-- Detecting missing values with `isna()`, counting nulls, and calculating missing-value percentages.
-- Converting text dates with `to_datetime()` and extracting date components.
-- Sorting by one or multiple columns, controlling sort order and NaN placement, and sorting indexes.
-- Retrieving top/bottom records with `nlargest()` and `nsmallest()`, and creating ranks with `rank()`.
-- Detecting duplicates, counting duplicate records, and removing duplicates by selected columns.
-- Cleaning text with `strip()`, whitespace normalization, `replace()`, and case standardisation.
-- Applying GroupBy and aggregation concepts to practical analytical questions in the later notebooks.
+A problem that helped connect several concepts was working with incomplete and untidy data. I practised checking missing values and their percentages, standardising text, converting date strings with `to_datetime()`, and identifying duplicate records. I learned that cleaning is not a single command: first inspect the data, then decide what needs fixing, and finally verify the result.
 
-The practice examples connect individual Pandas operations to data-cleaning and exploratory-analysis tasks.
+Sorting, ranking, top/bottom selection, and GroupBy practice helped me move from simply viewing a DataFrame to asking more focused questions about it.
 
 ## Author
 
